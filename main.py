@@ -118,7 +118,7 @@ def fit(s, limit, start):
 rect(0, 0, W, 118, (7, 11, 18))
 rect(0, 118, W, 121, RED)
 rect(0, 94, W, 98, (151, 187, 233))
-stamp("WORLD DIGEST", 42, 18, PAPER, 7)   # brand line, full masthead width
+stamp("WORLD DIGEST", 42, 16, PAPER, 7)   # brand line, full masthead width
 stamp("SUNDAY 6 DECEMBER 2026", 44, 74, (151, 187, 233), 4)  # dateline, hard to miss
 
 GX, GY, GW, GH, GXC, GYC = 36, 136, 464, 344, 24, 14
