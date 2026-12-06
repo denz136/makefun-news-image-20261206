@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261206/denz136/makefun-news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 [![reward](https://make.fun/badge/news-image-20261206/denz136/makefun-news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
-A pure-standard-library Python program that composes one 1024×1024 PNG summarising Sunday 6 December 2026's world news and writes it to `/output/entry.png`.
+A pure-standard-library Python program that composes one 1024x1024 PNG summarising Sunday 6 December 2026's world news and writes it to `/output/entry.png`.
 
 ## Run it
 
